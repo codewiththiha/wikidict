@@ -307,6 +307,34 @@
           "url": "https://kaikki.org/dictionary/English/words/kaikki.org-dictionary-English-words.jsonl.gz"
         }
       ]
+    },
+    {
+      "id": "freedict-en-ru",
+      "file": "packs/freedict-en-ru.parquet",
+      "from": "en",
+      "to": "ru",
+      "label": "English → Russian",
+      "name": "FreeDict English–Russian dictionary",
+      "rows": 152006,
+      "bytes": 4044752,
+      "sha256": "3fcc1ae6645d9e541a7a64552ae4a189ac9982a8efeade53c4be1a2530abb7a6",
+      "columns": [
+        "word",
+        "pos",
+        "definition",
+        "sense"
+      ],
+      "version": "FreeDict eng-rus 2025.11.23",
+      "built": "2026-11-26",
+      "licence": "CC-BY-SA-3.0",
+      "homepage": "https://freedict.org/",
+      "downloads": [
+        {
+          "bytes": 3948540,
+          "sha256": "f3dadcc29d7df6e77edb13b98a2ba2c3fac002852eddd8b557637f0b13d39c39",
+          "url": "https://download.freedict.org/dictionaries/eng-rus/2025.11.23/freedict-eng-rus-2025.11.23.src.tar.xz"
+        }
+      ]
     }
   ]
 }

@@ -123,3 +123,15 @@ homepage = "https://en.wiktionary.org/"
 downloads = [
   { file = "English.jsonl.gz", url = "https://kaikki.org/dictionary/English/words/kaikki.org-dictionary-English-words.jsonl.gz" },
 ]
+
+[[pack]]
+id = "freedict-en-ru"
+from = "en"
+to = "ru"
+name = "FreeDict English–Russian dictionary"
+converter = "freedict"
+licence = "CC-BY-SA-3.0"
+homepage = "https://freedict.org/"
+downloads = [
+  { file = "freedict-eng-rus-2025.11.23.src.tar.xz", url = "https://download.freedict.org/dictionaries/eng-rus/2025.11.23/freedict-eng-rus-2025.11.23.src.tar.xz" },
+]

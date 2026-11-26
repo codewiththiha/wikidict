@@ -90,6 +90,26 @@ Exact download URLs and sha256 hashes for each build are in
   The Royal Institute tag isn't used as a signal, because literary words
   carry it as often as everyday ones.
 
+### `freedict-en-ru`
+
+- **Source:** the FreeDict English–Russian dictionary, release 2025.11.23:
+  `https://download.freedict.org/dictionaries/eng-rus/2025.11.23/freedict-eng-rus-2025.11.23.src.tar.xz`
+  (TEI-P5 XML, 62,181 headwords). Built by WikDict from Wiktionary via
+  DBnary; shipped by the FreeDict project.
+- **Licence:** CC BY-SA 3.0 (the `COPYING` in the release and the TEI
+  header both state it).
+- **Pinning:** a dated release URL, so the bytes are fixed; the receipt
+  records the sha256.
+- **Kept:** the English headword, each Russian translation quote, the
+  English gloss as `sense`, and the part of speech. Wiki-links inside
+  translations (`[[word|form]]`) are reduced to the shown form.
+- **Dropped:** IPA pronunciations, prefix/suffix/symbol entries, and the
+  wiki-link markup some translations carry.
+- **Rank:** senses whose leading label is only grammatical (transitive,
+  uncountable …) keep the source's order first; senses marked with a
+  register, period or domain label (billiards, informal, archaic …) rank
+  after them.
+
 ### `mcfnlp-en-my`
 
 - **Source:** the [MCF NLP English–Myanmar dictionary](https://github.com/mcfnlp/Dictionary)
@@ -109,3 +129,5 @@ Exact download URLs and sha256 hashes for each build are in
 | [kengdic](https://github.com/garfieldnate/kengdic) | Korean | MPL/LGPL mix, and noisy machine-gathered glosses. krdict is curated and CC BY-SA. |
 | [LEXiTRON](https://www.nectec.or.th/) | Thai | Licence forbids commercial use. |
 | [FreeDict](https://freedict.org/) eng-fra | French | Far smaller than the Wiktionary translations, with no senses. |
+| [OpenRussian.org](https://github.com/Badestrand/russian-dictionary) | Russian | CC BY-SA 4.0 and usable read backwards, but English glosses are short word lists without senses, and the export has not been touched since 2022. |
+| [stardict-full-eng-rus](https://sourceforge.net/projects/xdxf/) | Russian | GPL-2.0-only; the repository only takes CC BY / CC BY-SA / CC0 / public-domain data. |
