@@ -15,6 +15,7 @@ LANGUAGES = {
     "fr": ("French", r"[A-Za-zÀ-ÿ]"),
     "es": ("Spanish", r"[A-Za-zÀ-ÿ]"),
     "de": ("German", r"[A-Za-zÀ-ÿß]"),
+    "ru": ("Russian", r"[Ѐ-ӿ]"),
 }
 
 

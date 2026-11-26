@@ -15,6 +15,7 @@ language pair, built from openly licensed dictionary data.
 | `wiktionary-en-fr` | English → French | 128,246 | 2.7 MB | pos, romanization, sense | [English Wiktionary extract of 2026-10-25](https://en.wiktionary.org/) | CC-BY-SA-4.0 |
 | `wiktionary-en-es` | English → Spanish | 146,587 | 2.7 MB | pos, romanization, sense | [English Wiktionary extract of 2026-10-25](https://en.wiktionary.org/) | CC-BY-SA-4.0 |
 | `wiktionary-en-de` | English → German | 161,737 | 3.1 MB | pos, romanization, sense | [English Wiktionary extract of 2026-10-25](https://en.wiktionary.org/) | CC-BY-SA-4.0 |
+| `wiktionary-en-ru` | English → Russian | 142,329 | 3.7 MB | pos, romanization, sense | [English Wiktionary extract of 2026-10-31](https://en.wiktionary.org/) | CC-BY-SA-4.0 |
 <!-- packs:end -->
 
 Every pack has `word` (English) and `definition`; the Columns cell lists the

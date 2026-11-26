@@ -7,7 +7,7 @@ Exact download URLs and sha256 hashes for each build are in
 
 ## Packs
 
-### `wiktionary-en-fr`, `wiktionary-en-es`, `wiktionary-en-de`
+### `wiktionary-en-fr`, `wiktionary-en-es`, `wiktionary-en-de`, `wiktionary-en-ru`
 
 - **Source:** the translation tables of the English Wiktionary, as extracted
   by [Wiktextract](https://github.com/tatuylonen/wiktextract) and published

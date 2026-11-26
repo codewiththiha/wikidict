@@ -110,3 +110,16 @@ homepage = "https://en.wiktionary.org/"
 downloads = [
   { file = "English.jsonl.gz", url = "https://kaikki.org/dictionary/English/words/kaikki.org-dictionary-English-words.jsonl.gz" },
 ]
+
+[[pack]]
+id = "wiktionary-en-ru"
+from = "en"
+to = "ru"
+name = "English Wiktionary translations into Russian"
+converter = "wiktionary"
+options = { lang_code = "ru" }
+licence = "CC-BY-SA-4.0"
+homepage = "https://en.wiktionary.org/"
+downloads = [
+  { file = "English.jsonl.gz", url = "https://kaikki.org/dictionary/English/words/kaikki.org-dictionary-English-words.jsonl.gz" },
+]
